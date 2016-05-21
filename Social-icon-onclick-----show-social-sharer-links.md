@@ -1,17 +1,17 @@
 Create a button to show the Social-Links container, using jQuery .click(), below (below just in this case, change top CSS property if you need) of the #share container, Font Awesome icons (http://fontawesome.io/icons/):
 
-    <!— on your HTML-->
+    <! //commented on your HTML-->
 
-    <!--this is the trigger -->
+    <! // commented - this is the trigger -->
     <div id="rrss-trigger"><i class="fa fa-share-alt" aria-hidden="true"></i></div>
 
-    <!--the plugin container -->
+    <! // commented - the plugin container -->
     <div id="share"></div>
 
 
-     // on your JS - jQuery - Scripts
+     / commented -  on your JS - jQuery - Scripts
      
-    // get the html content of the trigger and change font-awesome class on click (notice again we’re using font awesome, change class name to suit your needs)
+    / commented -  get the html content of the trigger and change font-awesome class on click (notice again we’re using font awesome, change class name to suit your needs)
 
     var icon = $('#rrss-trigger i');
     $('#rrss-trigger').click(function () {
@@ -21,7 +21,7 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-   // go back to initial icon/CSS class if user clicks outside the social container (!important: we're using the html5 <pre><main></pre> and <pre><footer></pre> tag, because it suits our needs, check what you need and change it! Remember this example is based on Font Awesome CSS classes, but should work for all CSS classes in project)
+   /  commented -  go back to initial icon/CSS class if user clicks outside the social container (!important: we're using the html5 <pre><main></pre> and <pre><footer></pre> tag, because it suits our needs, check what you need and change it! Remember this example is based on Font Awesome CSS classes, but should work for all CSS classes in project)
 
     $('main, footer').click(function () {
         if (icon.hasClass('fa-times')) {
@@ -32,7 +32,7 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-// go back to initial status/icon if user press ESC
+/ commented -  go back to initial status/icon if user press ESC
 
     $(document).on('keydown', function (e) {
         if (e.keyCode === 27) {
@@ -48,8 +48,8 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 ====================================
    
 
-// Styles - This is the LESS/CSS you could use… 
-// Use just LESS or CSS but not both!
+/ commented  -  Styles - This is the LESS/CSS you could use… 
+/ commented  -  Use just LESS or CSS but not both!
 
 
 /* ============ LESS ====================== */
