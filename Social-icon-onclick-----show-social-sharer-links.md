@@ -21,7 +21,7 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-   // go back to initial icon/CSS class if user clicks outside the social container (!important: we're using the html5 <code><main></code> and <code><footer></code> tag, because it suits our needs, check what you need and change it! Remember this example is based on Font Awesome CSS classes, but should work for all CSS classes in project)
+   // go back to initial icon/CSS class if user clicks outside the social container (!important: we're using the html5 <pre><main></pre> and <pre><footer></pre> tag, because it suits our needs, check what you need and change it! Remember this example is based on Font Awesome CSS classes, but should work for all CSS classes in project)
 
     $('main, footer').click(function () {
         if (icon.hasClass('fa-times')) {
