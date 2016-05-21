@@ -1,17 +1,17 @@
-Create a button to show the Social-Links container, using jQuery .click(), below (below just in this case, change top CSS property if you need) of the #share container, Font Awesome icons (http://fontawesome.io/icons/):
+Create a button to show the Social-Links container using jQuery .click(), above (above just in this case, change top CSS property if you need) the #share container, Font Awesome icons (http://fontawesome.io/icons/):
 
-    <! //commented on your HTML-->
+    <!-- HTML-->
 
-    <! // commented - this is the trigger -->
+    <!--this is the trigger -->
     <div id="rrss-trigger"><i class="fa fa-share-alt" aria-hidden="true"></i></div>
 
-    <! // commented - the plugin container -->
+    <!--the plugin container -->
     <div id="share"></div>
 
 
-     / commented -  on your JS - jQuery - Scripts
+     // JS - jQuery
      
-    / commented -  get the html content of the trigger and change font-awesome class on click (notice again we’re using font awesome, change class name to suit your needs)
+    // get the html content of the trigger and change font-awesome class on click (notice we’re using font awesome, change class name to suit your needs)
 
     var icon = $('#rrss-trigger i');
     $('#rrss-trigger').click(function () {
@@ -21,23 +21,23 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-   /  commented -  go back to initial icon/CSS class if user clicks outside the social container (!important: we're using the html5 <pre><main></pre> and <pre><footer></pre> tag, because it suits our needs, check what you need and change it! Remember this example is based on Font Awesome CSS classes, but should work for all CSS classes in project)
+   // go back to initial icon if user clicks outside the social container (!important: I'm using the html5 <main> and <footer> tag, because it suits my needs, check what you need and change it!)
 
     $('main, footer').click(function () {
-        if (icon.hasClass('fa-times')) {
-            $(icon).removeClass('fa-times').addClass('fa-share-alt');
+        if (icono.hasClass('fa-times')) {
+            $(icono).removeClass('fa-times').addClass('fa-share-alt');
             $('#share').toggle(100);
         }
     });
 
 
 
-/ commented -  go back to initial status/icon if user press ESC
+// go back to initial status/icon if user press ESC
 
     $(document).on('keydown', function (e) {
         if (e.keyCode === 27) {
-            if (icon.hasClass('fa-times')) {
-                $(icon).removeClass('fa-times').addClass('fa-share-alt');
+            if (icono.hasClass('fa-times')) {
+                $(icono).removeClass('fa-times').addClass('fa-share-alt');
                 $('#share').toggle(100);
             }
         }
@@ -45,21 +45,22 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-====================================
+=====================================
+
+Use just LESS or CSS but not both!
    
 
-/ commented  -  Styles - This is the LESS/CSS you could use… 
-/ commented  -  Use just LESS or CSS but not both!
+// Styles - This is the LESS/CSS you could use, for example…
 
 
-/* ============ LESS ====================== */
+// LESS
 
-//variables (use the @names you want):
-@red:#use_your_own_Hex_or_rgb_or_rgba;
-@blue:#use_your_own_Hex_or_rgb_or_rgba;
-@yellow:#use_your_own_Hex_or_rgb_or_rgba;
+//variables:
+@red:#use_your_own;
+@blue:#use_your_own;
+@yellow:#use_your_own;
 
-// Styles for the social container. Top-right positioned
+// Styles for the social container
 
 #rrss-trigger {
     position: fixed;
@@ -71,7 +72,7 @@ Create a button to show the Social-Links container, using jQuery .click(), below
         width: 1em;
         vertical-align: middle;
         font-size: 1.5em;
-        color:blue;
+        color:@blue;
         text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
     }
 }
@@ -113,10 +114,10 @@ Create a button to show the Social-Links container, using jQuery .click(), below
 
 
 
-/* ======  CSS  ———  !Remember to change the color less variables to something real ====== */
+
+// CSS. Remember to change color less variables :)
 
 //RRSS
-
 #rrss-trigger {
     position: fixed;
     z-index: 999;
@@ -124,15 +125,13 @@ Create a button to show the Social-Links container, using jQuery .click(), below
     padding: 15px;
     cursor: pointer;
 }
-
 #rrss-trigger i {
         width: 1em;
         vertical-align: middle;
         font-size: 1.5em;
-        color:blue;
+        color:@blue;
         text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
 }
-
 #share {
     display: none;
     position: fixed;
@@ -140,34 +139,34 @@ Create a button to show the Social-Links container, using jQuery .click(), below
     right: 13px;
     top:40px;
     padding: 5px;
-}
-
+    
+                
+    }
 #share .jssocials-shares {
-        background: yellow;
+        background: @yellow;
         border-radius: 6px;
         .sombra-sm;
         padding: 2px 0;
-}
-
+    }
 #share .jssocials-share {
-        display: block;
+        display: block @imp;
         text-align: center;
 }
-
 #share .jssocials-share-link {
         border: none;
-        color: blue;
-        padding: .5em 0.1em;
+        color: @blue;
+        padding: .5em 0.1em @imp;
 }
-
 #share .jssocials-share-link:hover {
-	color:red;
+	color:@red;
 }
-
 #share .fa.fa-facebook.jssocials-share-logo {
         padding-right: 6px;
 }
-
 #share .fa.fa-at.jssocials-share-logo {
 	padding-left: 4px;
 }
+
+
+
+
